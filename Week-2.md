@@ -4,4 +4,4 @@
 * Brief description points on key items learned + discussed this week
 
 ## Labs:
-* `Lab Entries Go Here`
+* [[Activity 2-1]]
