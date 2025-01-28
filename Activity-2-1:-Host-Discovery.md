@@ -10,9 +10,8 @@ In this activity, we use tools and commands such as ping, fping, nmap, and Wires
 * nmap
 * Wireshark
 
-## Objective:
-Our goal for this lab is to
-(Screenshot)
+## Reflection:
+Overall I found this class activity to be helpful as I was able to better understand the differences between network host reconnaissance tools such as ping, fping, and nmap. I thought it was interesting being able to test and observe the differences between each tool (as well as learning how to script out own tools). Lastly, I found Wireshark to be a useful utility for be...
 
 ===
 ## Working Notes/Documentation:
