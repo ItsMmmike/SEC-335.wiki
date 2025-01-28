@@ -44,7 +44,7 @@ fping -g 10.0.5.2 10.0.5.50 | tee hosts.txt | fping -a > sweep2.txt
 ![{1CCE90C0-7D9D-4FB7-AFAC-78A1C9F31730}](https://github.com/user-attachments/assets/a75e2a72-1324-45a4-8c81-a3849a9dd827)
 
 ### NMAP
-> NMAP (Network Mapper) is an open-source cmd tool commonly used to used to scan network IPs and Ports to discover open hosts and services. This utility is also commonly used to locate potential vulnerabilities within a given network environment.
+> [NMAP](https://nmap.org/book/man.html) (Network Mapper) is an open-source cmd tool commonly used to used to scan network IPs and Ports to discover open hosts and services. This utility is also commonly used to locate potential vulnerabilities within a given network environment.
 * In this activity, I used NMAP to scan for open hosts within a given IP Range and then output the result to a file (ex. sweep3.txt)
 * The following command below was used to locate hosts within the target range as shown below:
 
