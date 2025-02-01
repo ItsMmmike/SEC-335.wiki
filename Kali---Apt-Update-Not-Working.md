@@ -32,3 +32,7 @@ sudo apt update
 ### Screenshot of "apt update" working:
 
 ![image](https://github.com/user-attachments/assets/3a585a93-d2b7-43b4-b3e7-573d4dc15c76)
+
+### REF Links:
+* https://www.reddit.com/r/Kalilinux/comments/ij7trs/unable_to_update_kali_on_pi/ (correct kali keyserver location)
+* https://askubuntu.com/a/1300076 (commands used to import GPG keyring)
