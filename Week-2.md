@@ -8,3 +8,7 @@
 * [[Activity 2-1: Host Discovery]]
 * [[Assignment 2-1: Host Discovery Pt.1]]
 * [[Assignment 2-2: Host Discovery Pt.2]]
+
+***
+Troubleshooting:
+* [[Kali - Apt Update Not Working]]
