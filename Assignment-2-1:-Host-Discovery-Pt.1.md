@@ -1,10 +1,13 @@
 # Host Discovery Pt.1
 
 ## Purpose:
-(info here)
+In this lab, we learn about different methods of implementing and running port scans using our Class Kali Linux VM. 
 
 ## Materials:
-(materials-here)
+* Class Kali VM
+* Wireshark
+* Bash
+* Nmap
 
 ## Objective:
 (brief lab details here)
