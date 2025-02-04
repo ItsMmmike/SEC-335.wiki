@@ -24,6 +24,9 @@ gpg --no-default-keyring --keyring ./kali_keyring.gpg --import kali.key
 gpg --no-default-keyring --keyring ./kali_keyring.gpg --export > ./kali.gpg
 sudo mv ./kali.gpg /etc/apt/trusted.gpg.d
 
+### Alternative Command to Run
+sudo wget https://archive.kali.org/archive-key.asc -O /etc/apt/trusted.gpg.d/kali-archive-keyring.asc
+
 # Update apt package repositories
 sudo apt update
 
