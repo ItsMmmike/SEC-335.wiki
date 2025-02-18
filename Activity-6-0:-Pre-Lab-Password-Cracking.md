@@ -55,3 +55,21 @@ As shown above, the following SHA256 Password Hash was generated for the `secret
 
 ![{6A891203-DC4B-4BD9-B975-8388735FEB2E}](https://github.com/user-attachments/assets/c41251ea-9665-4329-875a-5b67258436c6)
 
+===
+## Deliverables:
+
+### Deliverable 1: 
+
+![{76753B43-071F-49CF-BE6B-04588C5A0E6F}](https://github.com/user-attachments/assets/ba98f85d-b2fe-43fb-9615-122bb475b14b)
+
+![{25A32052-71C9-414E-8E60-DB8986A4291B}](https://github.com/user-attachments/assets/562c2e64-e621-4ea2-8e2a-f3df6b538fe2)
+
+> Figures 1.1 + 1.2: Screenshots of my generated MD5 and SHA256 Password Hashes for the "secret1" rockyou.txt wordlist string
+
+### Deliverable 2:
+
+![{7296ED05-E3B6-45B4-81E7-1D1A7AE12460}](https://github.com/user-attachments/assets/78915d56-bdb8-4f6c-ad0a-4f2c7eac4acd)
+
+![{6A891203-DC4B-4BD9-B975-8388735FEB2E}](https://github.com/user-attachments/assets/c41251ea-9665-4329-875a-5b67258436c6)
+
+> Figures 2.1 + 2.2: Screenshots of my online reverse searches for my MD5 and SHA256 password hashes
