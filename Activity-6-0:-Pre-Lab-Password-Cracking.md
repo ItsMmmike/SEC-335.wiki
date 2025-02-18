@@ -24,7 +24,7 @@ echo -n 'secret1' | md5sum
 ![{76753B43-071F-49CF-BE6B-04588C5A0E6F}](https://github.com/user-attachments/assets/ba98f85d-b2fe-43fb-9615-122bb475b14b)
 
 As shown above, the following MD5 Password Hash was generated for the `secret1` password:
-``
+`e52d98c459819a11775936d8dfbb7929`
 
 ### MD5 Password Hash Online Search
 
@@ -42,7 +42,7 @@ echo -n 'secret1' | sha256sum
 ![{25A32052-71C9-414E-8E60-DB8986A4291B}](https://github.com/user-attachments/assets/562c2e64-e621-4ea2-8e2a-f3df6b538fe2)
 
 As shown above, the following SHA256 Password Hash was generated for the `secret1` password:
-``
+`5b11618c2e44027877d0cd0921ed166b9f176f50587fc91e7534dd2946db77d6`
 
 
 ### SHA256 Password Hash Online Search
