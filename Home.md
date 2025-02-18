@@ -6,5 +6,9 @@ In this course we learn about the incident handling process. Today’s organizat
 ### Table of Contents:
 * [[Week 1]]
 * [[Week 2]]
+* [[Week 3]]
+* [[Week 4]]
+* [[Week 5]]
+* [[Week 6]]
 ***
 * [[Templates]]
