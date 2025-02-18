@@ -27,6 +27,10 @@ As shown above, the following MD5 Password Hash was generated for the `secret1` 
 `e52d98c459819a11775936d8dfbb7929`
 
 ### MD5 Password Hash Online Search
+* Based on a brief internet search, I was able to locate the reverse MD5 Hash for my activity password
+* To find this result, I ran a browser search using the keywords: `<MD5-Password-Hash-Here> hash`
+
+![{7296ED05-E3B6-45B4-81E7-1D1A7AE12460}](https://github.com/user-attachments/assets/78915d56-bdb8-4f6c-ad0a-4f2c7eac4acd)
 
 
 
@@ -46,3 +50,8 @@ As shown above, the following SHA256 Password Hash was generated for the `secret
 
 
 ### SHA256 Password Hash Online Search
+* Running another brief search of my output password hash online, I was able to locate the reverse SHA256 hash
+* To find this result, I ran a browser search using the keywords: `<SHA256-Password-Hash-Here> hash`
+
+![{6A891203-DC4B-4BD9-B975-8388735FEB2E}](https://github.com/user-attachments/assets/c41251ea-9665-4329-875a-5b67258436c6)
+
