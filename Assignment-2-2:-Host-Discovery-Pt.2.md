@@ -1,10 +1,13 @@
 # Host Discovery Pt.2
 
 ## Purpose:
-(info here)
+In this assignment, we use Wireshark and NMAP in order to learn how to conduct port scanning and host discovery of systems using our Class Kali and Win10 VMs.
 
 ## Materials:
-(materials-here)
+* Class Win10 VM
+* Class Kali VM
+* Nmap
+* Wireshark
 
 ## Objective:
 (brief lab details here)
