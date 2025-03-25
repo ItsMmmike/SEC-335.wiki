@@ -20,3 +20,10 @@ In this assignment, we use Wireshark and NMAP in order to learn how to conduct p
 
 ### Note-Title-Goes-Here
 (info here)
+
+===
+## Deliverables:
+
+### Deliverable 1:
+
+![image](https://github.com/user-attachments/assets/6d4e93a8-65c1-4572-b719-fbf528c67b35)
