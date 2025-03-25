@@ -18,7 +18,7 @@ In this assignment, we use Wireshark and NMAP in order to learn how to conduct p
 ===
 ## Working Notes/Documentation:
 
-### Note-Title-Goes-Here
+### Nmap Flag Notes
 (info here)
 
 ===
