@@ -11,7 +11,7 @@ In this assignment, we use Wireshark and NMAP in order to learn how to conduct p
 
 ## Reflection:
 Overall, I found nmap to be a useful tool for enumerating devices on the network as well as locating open ports/services on said systems.
-In terms of ethical hacking, I find this to be an especially useful tool as nmap can be used to help provide insight on potentially vulnerable systems and services (which could then potentially be exploited to gain access into a target environment). I also appreciate the customizability of the nmap command as you can use a variety of different flags and options to best suit the needs of your network test and or reconnaissance. 
+In terms of ethical hacking, I find this to be an especially helpful as nmap can be used to help provide insight on potentially vulnerable systems and services (which could then potentially be exploited to gain access into a target environment). I also appreciate the customizability of the nmap command as you can use a variety of different flags and options to best suit the needs of your network test and or reconnaissance. 
 
 ===
 ## Working Notes/Documentation:
