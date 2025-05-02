@@ -1,14 +1,11 @@
 # Password Guessing
 
 ## Purpose:
-* In this lab, we learn how to use tools such as 
+* In this lab, we use tools such as CEWL, Rsmangle, Dirb, and Hydra in order to learn how to guess user HTTP and SSH user passwords for a given target system (bios.shire.org | 10.0.5.21)
 
 ## Materials:
-(materials-here)
-
-## Objective:
-(brief lab details here)
-(Screenshot)
+* Class Kali VM
+* Target System - `bios.shire.org (10.0.5.21)`
 
 ===
 ## Working Notes/Documentation:
