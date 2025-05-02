@@ -1,7 +1,7 @@
 # SEC-335: Week 5
 
 ## Overview:
-* Brief description points on key items learned + discussed this week
+* In this week, we look into using various password cracking techniques and tools such as John The Ripper (JTR) and Hashcat in order to retrieve user passwords using the password hashes from the "/etc/shadow" file.
 
 ## Labs:
-* `Lab Entries Go Here`
+* [[Lab 5.1 - Password Guessing]]
