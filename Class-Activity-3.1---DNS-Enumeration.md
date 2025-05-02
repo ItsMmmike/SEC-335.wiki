@@ -12,8 +12,8 @@ Overall, I found this assignment to be helpful as I found it interesting how DNS
 ===
 ## Working Notes/Documentation:
 
-### Note-Title-Goes-Here
-(info here)
+### Work-In-Progress
+info goes here
 
 ===
 ## Deliverables:
