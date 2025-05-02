@@ -1,4 +1,4 @@
-# DNS Enumberation
+# DNS Enumeration
 
 ## Purpose:
 (info here)
