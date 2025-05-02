@@ -1,7 +1,7 @@
 # SEC-335: Week 3
 
 ## Overview:
-* Brief description points on key items learned + discussed this week
+* In this week, we learn various different target detection techniques such as DNS Enumeration.
 
 ## Labs:
-* `Lab Entries Go Here`
+* [[Class Activity 3.1 - DNS Enumeration]]
